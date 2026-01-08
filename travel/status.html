@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flex box</title>
+    <style>
+        header{
+            text-align: center;
+            margin: 20px;
+            border: 5px solid black;
+        }
+        .container{
+    height: 650px;
+    width: 1200px;
+    background-color:teal;
+    border: 5px solid black;
+    color: white;
+    padding:20px;
+    display:flex;
+   }
+   .first{
+    height: 500px;
+    width:500px;
+    margin-left: 10px;
+   }
+   .first img{
+    margin: 20px 20px;
+    gap: 10px;
+   }
+   .second{
+    height: 500px;
+    width:500px;
+   }
+   .second img{
+    margin: 20px 20px;
+    gap: 10px;
+   }
+   .thrid{
+    height: 100px;
+    width:100px;
+    align-content: center;
+   }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>PLACES TO VISIT IN INDIA</h1>
+    </header>
+    <section id="locations">
+        <div class="container">
+            <div class="first">
+                <img src="./cards/status/budda.jpeg" alt="indian gate" height="200px" width="300px">
+                <h2>BUDDA STATUE</h2>
+                <img src="./cards/status/equality.jpeg" alt="taj" height="200px" width="300px">
+                <h2>EQUALITY STATUE</h2>
+            </div>
+            <div class="second">
+                <img src="./cards/status/hanuman.jpeg" alt="city" height="200px" width="300px">
+                <h2>HANUMAN STATUE</h2>
+                <img src="./cards/status/hydra.jpeg" alt="hawa" height="200px" width="300px">
+                <h2>HYDRA STATUE</h2>
+            </div>
+            <div class="second">
+                <img src="./cards/status/shiva.jpeg" alt="mysore" height="200px" width="300px">
+                <h2>LORD SHIVA STATUE</h2>
+                <img src="./cards/status/unity.jpeg" alt="amer" height="200px" width="300px">
+                <h2>STATUE OF UNITY</h2>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
