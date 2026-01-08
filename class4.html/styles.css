@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.landing{
+    background: url("./pics/beauti.jpeg");
+    background-size: cover;
+    background-position: center;
+    height: 1000px;
+    width: 1000px;
+}
+.landing h1{
+    text-align: center;
+    font-size: 55px;
+    color:hsla(34, 78%, 91%,1);
+    padding-top: 270px;
+}
+.landing p{
+    text-align: center;
+    font-size: 25px;
+    color:#faead6;
+    padding: 20px;
+    font-style: italic;
+    cursor:copy;
+}
+button{
+    padding: 10px 35px;
+    background-color:rgba(250, 235, 215,0.6);
+    color:black;
+    border: 0ch;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-top: 2px;
+    font-size: 20px;
+    margin-left: 42%; 
+}
+button:hover{
+    background-color: white;
+}

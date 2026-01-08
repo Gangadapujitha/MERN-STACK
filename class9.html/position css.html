@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            background-color: blueviolet;
+            border: 5px solid black;
+            padding: 40px;
+            margin: 25px;
+            width: 800px;
+            height: 1000px;
+        }
+        .box{
+            height: 45px;
+            width: 700px;
+            padding: 10px;
+            margin: 15px;
+            border: 2px solid black;
+        }
+        .box1{
+            background-color: bisque;
+            position: relative;
+            top: 50px;
+        }
+        .box2{
+            background-color:aqua;
+            position: absolute;
+            left: 700px;
+        }
+        .box3{
+            background-color:red;
+            position: sticky;
+            top: 50px;
+        }
+        .box4{
+            background-color: white;
+            position: fixed;
+            top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box box1">box1</div>
+        <div class="box box2">box2</div>
+        <div class="box box3">box3</div>
+        <div class="box box4">box4</div>
+    </div>
+</body>
+</html>

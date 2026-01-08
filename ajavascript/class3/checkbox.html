@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form id="checkboxForm">
+        <input type="checkbox" name="" id="agree">i agree
+        <button type="submit">Submit</button>
+    </form>
+    <script>
+        const form=document.getElementById("checkboxForm");
+        form.addEventListener("submit",(e)=>{
+            e.preventDefault();
+            const agree=document.getElementById("agree").checked;
+            if(!agree){
+                alert("please agree to the terms and conditions");
+                return;
+            }
+            alert("form hass been submitted");
+        });
+    </script>
+</body>
+</html>

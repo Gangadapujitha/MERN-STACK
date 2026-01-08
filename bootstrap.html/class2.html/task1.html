@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cards using flexbox</title>
+    <style>
+        .head{
+            text-align: center;
+            justify-content: center;
+            background-color: aqua;
+            font-size: 50px;
+            padding: 10px 10px;
+            padding-bottom: 10px;
+        }
+        .container{
+            padding-top: 20px;
+            display: flexbox;
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+        }
+        .box1{
+            text-align: center;
+            justify-content: center;
+            padding:10px 10px;
+            width: 200px;
+            height: 300px;
+            border: 3px solid black;
+            border-radius: 5px;
+        }
+        .box2{
+            text-align: center;
+            justify-content: center;
+            padding:10px 10px;
+            width: 200px;
+            height: 300px;
+            border: 3px solid black;
+            border-radius: 5px;
+        }
+        
+        .box3{
+            text-align: center;
+            justify-content: center;
+            padding:10px 10px;
+            width: 200px;
+            height: 300px;
+            border: 3px solid black;
+            border-radius: 5px; 
+        }
+        
+        .box4{
+            text-align: center;
+            justify-content: center;
+            padding:10px 10px;
+            width: 200px;
+            height: 300px;
+            border: 3px solid black;
+            border-radius: 5px;
+        }
+        img{
+            height: 100px;
+            width: 100px;
+            border-radius: 50px;
+        }
+        button{
+            background-color: blueviolet;
+            border: 2px solid black;
+            border-radius: 5px;
+        }
+        @media(max-width: 978px){
+            .container{
+                display: grid;
+                grid-template-columns: repeat(3,220px);
+            }
+        }
+        @media(max-width: 768px){
+            .container{
+                display: grid;
+                grid-template-columns: repeat(2,220px);
+            }
+        }
+        @media(max-width: 678px){
+            .container{
+                display: grid;
+                grid-template-columns: repeat(1,220px);
+            }
+        }
+        }
+    </style>
+</head>
+<body>
+    <header class="head">EVENT MANAGEMENT</header>
+        <div class="container">
+            <div class="box1">
+                <h2>marriage</h2>
+                <img src="./pics/marriage.jpg" alt="..."/>
+                <p>The best thing to hold onto in life is each other </p>
+                <button>click</button>
+            </div>
+            <div class="box2">
+                <h2>Birthday</h2>
+                <img src="./pics/birthday.jpg" alt="..."/>
+                <p>The special in everyone's life</p>
+                <button>click</button>
+            </div>
+            <div class="box3">
+                <h2>Half saree function</h2>
+                <img src="./pics/half saree.jpg" alt="..."/>
+                <p>Celebrating the onset of glorious womanhood</p>
+                <button>click</button>
+            </div>
+            <div class="box4">
+                <h2>marriage</h2>
+            <img src="./pics/college.jpg" alt="..."/>
+            <p>Tthe most beautiful experience in our life</p>
+            <button>click</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

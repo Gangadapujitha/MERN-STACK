@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    margin: 20px,30px;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+ body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+   background-image: url("./pics/books.jpeg");
+   background-repeat: no-repeat;
+   background-size: cover;
+   object-fit: cover;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: rgb(219, 166, 166);
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+    font-size: 16px;
+}
+
+nav a.active {
+    border-bottom: 2px solid black;
+}
+nav a:hover{
+    color: blue;
+    text-decoration: underline;
+}
+.web {
+    background-image: url("./books.jpeg");
+    background-size: cover;
+    background-position: initial;
+    background-repeat:  no-repeat;
+    height: 100vh;
+    text-align: center;
+}
+
+.web h1 {
+    text-align: center;
+    font-size: 50px;
+    color: rgba(210,200,255,1);
+    padding-top: 250px;
+
+}
+
+.web p {
+    text-align: center;
+    font-size: 25px;
+    color: white;
+    padding-top: 20px;
+    font-style: italic;
+
+}
+
+.button {
+    padding: 10px 5opx;
+    background-color: azure;
+    color: #c595bf;
+     border: none;
+    cursor: pointer;
+     margin-top: 20px;
+    font-size: 20px;
+
+}
+
+.image img {
+    width: 500px;
+    max-height: 400px;
+}

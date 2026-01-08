@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            text-align:left;
+            text-decoration:darkblue;
+        }
+    </style>
+</head>
+<body algin-items="center">
+    <form>
+        <fieldset width="20">
+            <h1>EVENT MANAGEMENT FORM </h1>
+            NAME:<input type="text" name="name" placeholder="enter your full name">
+            <br>
+            <br>
+            PHONE NUMBER:<input type="number" name="" id="">
+            <br>
+            <br>
+            AGE:<input name="number" id="">
+            <br>
+            <br>
+            GENDER:<input type="radio" id="male">male<input type="radio" id="female">female<input type="radio" id="others">others
+            <br>
+            <br>
+            Email:<input type="email" placeholder="enter your email">
+            <br>
+            <br>
+            ADDRESS:<input type="text" name="address" placeholder="enter your address">
+            <br>
+            <br>
+            <label for="country">COUNTRY:</label>
+            <select name="country">
+                <option value=""></option>
+                <option value="us">USA</option>
+                <option value="uk">UK</option>
+                <option value="canada">CANADA</option>
+                <option value="india">INDIA</option>
+            </select>
+            state:<select name="state">
+                <option value=""></option>
+                <option value="us">states in USA</option>
+                <option value="uk">states in UK</option>
+                <option value="canada">states in CANADA</option>
+                <option value="india">states in INDIA</option>
+            </select>
+            <br>
+            <br>
+            EVENT:<input type="text" name="event" placeholder="enter your event name">
+            <br>
+            <br>
+           <label for="food">FOOD:</label>
+            <select name="food">
+                <optgroup label="veg">
+                    <option value=""></option>
+                    <option value="paneer">paneer</option>
+                    <option value="fried rice">fried rice</option>
+                    <option value="veg biryani">aveg biryani</option>
+                </optgroup>
+                <optgroup label=non veg">
+                    <option value="chicken">chicken</option>
+                    <option value="mutton">mutton</option>
+                    <option value="fish">fish</option>
+                    <option value="frans">frans</option>
+                </optgroup>
+            </select>
+           <fieldset>
+            ADDITIONAL information:
+            <textarea name="text" id="" placeholder="information....." rows="5" cols="20"></textarea>
+           </fieldset>
+           <fieldset>
+            DECORATION:<textarea name="text" id="" placeholder="enter decoration requirements....." rows="5" cols="20"></textarea>
+            <br>
+            <br>
+           </fieldset>
+           <input type="checkbox" name="terms">i agree to trem and conditions:<a href="trems of privacy">here</a>
+           <br>
+           <br>
+           <button>submit</button>
+           <button>reset</button>
+        </fieldset>
+    </form>
+</body>
+</html>

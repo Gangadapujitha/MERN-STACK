@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form id="basicForm">
+        <label for="">
+            Name: <input type="text" name="" id="name" placeholder="Enter your name">
+        </label>
+        <br>
+        <label for="">
+            Email: <input type="email" name="" id="email" placeholder="enter your mail">
+        </label>
+        <br>
+        <br>
+        <label for="">
+            password: <input type="password" name="" id="password" placeholder="enter a strong password">
+        </label>
+        <br>
+        <button type="submit">submit</button>
+    </form>
+    <script>
+        const form=document.getElementById("bacicForm");
+        form.addEventListener("submit",event=>{
+            event.preventDefault();
+
+            const name=document.getElementById("name").value;
+            const email=document.getElementById("email").value;
+            const password=document.getElementById("password").value;
+
+            if(name===" "){
+                alert("enter a valid name");
+                return;
+
+            }
+            if(email===" "){
+                alert("please enter a mail address");
+                return;
+            }
+            if(password===" "){
+                alert("please enter a password");
+            }
+            alert(`form has been submited: username is ${name} and email ${email} `);
+        });
+    </script>
+</body>
+</html>

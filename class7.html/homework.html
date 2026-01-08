@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aitam Bites</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color:cyan;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background-color: #fffaf3;
+        }
+
+        nav {
+            display: flex;
+            gap: 20px;
+        }
+        nav a {
+            text-decoration: none;
+            color: black;
+            font-weight: 500;
+            font-size: 16px;
+        }
+
+        nav a.active {
+            border-bottom: 2px solid black;
+        }
+
+        .food {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 50px;
+        }
+
+        .items h1 {
+            font-size: 48px;
+            font-weight: bold;
+            margin: 0;
+        }
+
+        .items p {
+            font-size: 16px;
+            line-height: 1.6;
+            margin: 20px 0;
+            color: #555;
+        }
+
+        .button {
+            display: inline-block;
+            background-color:white;
+            color: black;
+            padding: 10px 20px;
+            text-decoration: none;
+            font-size: 16px;
+            border-radius: 5px;
+            font-style: bold;
+        }
+
+        .image img {
+            width: 500px;
+            max-height: 400px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h2>Aitam Bites</h2>
+        </div>
+        <nav>
+            <a href="#" class="active">Home</a>
+            <a href="#">About</a>
+            <a href="#">Menu</a>
+            <a href="#">Reviews</a>
+            <a href="#">Download App</a>
+        </nav>
+    </header>
+    <div class="food">
+        <div class="items">
+            <h1>Savor the flavor, <br>cherish the moment.</h1>
+            <p>Restaurants are more than just dining spaces; they are hubs of culinary <br>creativity and cultural experiences. 
+                From casual cafes offering quick bites.</p>
+            <a href="#" class="button">Menu</a>
+        </div>
+        <div class="image">
+            <img src="./food.jpeg" alt="food">
+        </div>
+    </div>
+</body>
+</html>
