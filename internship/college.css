@@ -1,0 +1,23 @@
+body{
+    align-items: center;
+    justify-content: center;
+    margin: 10px 10px;
+    padding: 10px 10px;
+}
+h1{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 20px;
+    margin: 10px 10px;
+    padding: 10px;
+    align-items: center;
+}
+div{
+    display: flexbox;
+    padding-left: 5px;
+    margin: 5px;
+}
+.container{
+    display: flexbox;
+    padding-left: 5px;
+    margin: 5px;
+}

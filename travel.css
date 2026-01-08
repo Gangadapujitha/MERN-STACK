@@ -1,0 +1,144 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.head{
+    display: flex;
+    align-items: center;
+}
+.landing{
+    background-image: url("./pics/mine.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 500px;
+    width:100%;
+    text-align: center;
+    color: white;
+    padding: 110px;
+    font-size: 30px;
+    font-display:berlines;
+}
+.landing p{
+    color:white;
+    margin: 20px;
+}
+.landing button{
+    margin: 20px;
+    padding: 10px;
+    cursor: pointer;
+    color: black;
+    font-size: large;
+    background-color: white;
+}
+div{
+    font-size: 20px;
+    color: white;
+    font-size: 30px;
+    margin: 20px;
+}
+.logo{
+    display: flex;
+    margin-right: 100px;
+    gap: 490px;
+    color: red;
+    font-family: Algerian;
+}
+.navbar{
+    display: flex;
+    list-style-type: none;
+    color: white;
+}
+nav{
+    color: white;
+}
+nav a{
+    margin: 5px;
+    color: white;
+}
+.links{
+    display: flex;
+    list-style-type: none;
+    list-style: none;
+    padding: 10px;
+    gap: 20px;
+    font-style: bold;
+    color: white;
+    font-size: 20px;
+    align-items: center;
+}
+.navbar a:hover{
+    color:white;
+}
+header{
+    display: flex;
+    gap: 600px;
+    background-color:blue;
+}
+#location{
+    padding: 10px;
+    text-align: center;
+}
+#location h1{
+    font-size: 2rem;
+    
+    background-color: blue;
+    font-size: 50px;
+    color: white;
+}
+.cards-container{
+    display: flex;
+    
+    padding: 20px;
+    
+}
+.card{
+    border: 5px solid blue;
+    text-align: center;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+    height: 350px;
+    width: 900px;
+
+}
+.card img{
+    width: 100%;
+    height: 100px;
+}
+.card h3{
+    margin: 10px 0;
+    text-align: center;
+    color: black;
+    font-size: 25px;
+
+}
+.card p{
+    margin: 10px 0;
+    text-align: center;
+    padding: 10px;
+    color: black;
+    font-size: 20px;
+}
+.card button{
+    padding: 10px 20px;
+    font-size: 30px;
+    cursor: pointer;
+    background-color: blue;
+    color: white;
+}
+.card a:hover{
+    color: white;
+}
+.foot{
+    text-align: center;
+    background-color: blue;
+    height: 200px;
+    padding: 50px;
+    color: white;
+    font-size: 20px;
+}
+
+
+

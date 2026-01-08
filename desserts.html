@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flex box</title>
+    <style>
+        header{
+            text-align: center;
+            margin: 20px;
+            border: 5px solid black;
+        }
+        .container{
+    height: 1000px;
+    width: 1200px;
+    background-color:teal;
+    color: white;
+    border: 5px solid black;
+    padding:20px;
+    display:flex;
+   }
+   .first{
+    height: 500px;
+    width:500px;
+    margin-left: 10px;
+   }
+   .first img{
+    margin: 20px 20px;
+    gap: 10px;
+   }
+   .second{
+    height: 500px;
+    width:500px;
+   }
+   .second img{
+    margin: 20px 20px;
+    gap: 10px;
+   }
+   .thrid{
+    height: 100px;
+    width:100px;
+    align-content: center;
+   }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>PLACES TO VISIT IN INDIA</h1>
+    </header>
+    <section id="locations">
+        <div class="container">
+            <div class="first">
+                <img src="./cards/desserts/barmar.jpeg" alt="indian gate" height="200px" width="300px">
+                <h2>BARMAR DESSERT</h2>
+                <img src="./cards/desserts/cholistan.jpeg" alt="taj" height="200px" width="300px">
+                <h2>CHOLISTAN DESSERT</h2>
+                <img src="./cards/desserts/frf.jpeg" arlt="charminar" height="200px" width="300px">
+                <HARMINARh2>FRF DESSERT</HARMINARh2>
+            </div>
+            <div class="second">
+                <img src="./cards/desserts/sahara.jpeg" alt="city" height="200px" width="300px">
+                <h2>SAHARA DESSERT</h2>
+                <img src="./cards/desserts/trans-himalayan.jpeg" alt="hawa" height="200px" width="300px">
+                <h2>TRANS-HIMALAYA DESSERT</h2>
+                <img src="./cards/desserts/valley.jpeg" alt="lotus" height="200px" width="300px">
+                <h2>VALLEY DESSERT</h2>
+            </div>
+            <div class="second">
+                <img src="./cards/desserts/thar.jpg" alt="mysore" height="200px" width="300px">
+                <h2>THAR DESSERT</h2>
+                <img src="./cards/desserts/kutch.jpeg" alt="amer" height="200px" width="300px">
+                <h2>KUTCH DESSERT</h2>
+                <img src="./cards/desserts/nubravalley.jpg" alt="amer" height="200px" width="300px">
+                <h2>NUBRA VALLEY DESSERT</h2>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
